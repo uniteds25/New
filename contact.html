@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us & Price Inquiry | BM Furnitures</title>
+  <meta name="description" content="Contact BM Furnitures for custom quotes, orders, and pricing. Call +923055611428 or email bmfurnitures74@gmail.com." />
+  
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fas fa-phone-alt"></i> +923055611428</span>
+        <span><i class="fas fa-envelope"></i> bmfurnitures74@gmail.com</span>
+      </div>
+      <div class="top-info">
+        <a href="https://wa.me/923055611428?text=Hello%20BM%20Furnitures,%20I%20have%20an%20inquiry." target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+        <div class="brand-text">
+          <span class="brand-name">BM FURNITURES</span>
+          <span class="brand-tagline">Bespoke Elegance</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="catalog.html" class="nav-link">Catalog & Pricing</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-whatsapp" onclick="openGeneralWhatsApp()">
+          <i class="fab fa-whatsapp"></i> WhatsApp Quote
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <div style="background: linear-gradient(180deg, #181a1f 0%, #111215 100%); padding: 4rem 0 2rem 0; border-bottom: 1px solid var(--border-dark);">
+    <div class="container" style="text-align: center;">
+      <span class="section-tag">Get In Touch</span>
+      <h1 class="section-title">Contact BM Furnitures</h1>
+      <p class="section-desc" style="margin: 0 auto;">Reach out for price inquiries, custom orders, or showroom consultations.</p>
+    </div>
+  </div>
+
+  <!-- Contact Form & Info Section -->
+  <section style="padding: 5rem 0;">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Contact Cards -->
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Direct Channels</h3>
+          
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4 style="color: #fff; font-size: 1.1rem; margin-bottom: 0.2rem;">WhatsApp Inquiry</h4>
+              <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem;">Fastest response for pricing & photos.</p>
+              <a href="https://wa.me/923055611428" target="_blank" style="color: #25d366; font-weight: 600; font-size: 0.95rem;">+92 305 5611428</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4 style="color: #fff; font-size: 1.1rem; margin-bottom: 0.2rem;">Phone Call</h4>
+              <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem;">Available Mon-Sat (10:00 AM - 9:00 PM)</p>
+              <a href="tel:+923055611428" style="color: var(--gold-primary); font-weight: 600; font-size: 0.95rem;">+92 305 5611428</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4 style="color: #fff; font-size: 1.1rem; margin-bottom: 0.2rem;">Email Address</h4>
+              <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 0.5rem;">For formal inquiries & quotes.</p>
+              <a href="mailto:bmfurnitures74@gmail.com" style="color: var(--gold-light); font-weight: 500; font-size: 0.9rem;">bmfurnitures74@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Form -->
+        <div style="background: var(--bg-card); padding: 2.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-dark);">
+          <span class="section-tag">Send Message</span>
+          <h3 style="font-size: 1.75rem; margin-bottom: 1.5rem;">Price & Custom Order Request</h3>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Full Name *</label>
+              <input type="text" id="contactName" class="form-control" placeholder="e.g. Ahmed Khan" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactPhone">Your WhatsApp / Phone Number *</label>
+              <input type="tel" id="contactPhone" class="form-control" placeholder="e.g. +92 300 1234567" required />
+            </div>
+
+            <div class="form-group">
+              <label for="contactCategory">Interested Category</label>
+              <select id="contactCategory" class="form-control" style="cursor: pointer;">
+                <option value="Bedrooms & Beds">Bedrooms & Master Beds</option>
+                <option value="Living Room Sofas">Living Room Sofas & Suites</option>
+                <option value="Designer Armchairs">Designer Accent Chairs</option>
+                <option value="Bespoke Custom Furniture">Full House Custom Furniture</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMsg">Your Requirement / Custom Specifications</label>
+              <textarea id="contactMsg" class="form-control" rows="4" placeholder="Mention size requirements, wood polish, fabric preference, or pricing questions..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 1rem; font-size: 1rem;">
+              <i class="fab fa-whatsapp"></i> Send Request via WhatsApp
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+            <div class="brand-text">
+              <span class="brand-name">BM FURNITURES</span>
+              <span class="brand-tagline">Bespoke Elegance</span>
+            </div>
+          </div>
+          <p>Handcrafted furniture crafted with passion and precision. Direct pricing via WhatsApp.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Catalog & Pricing</a></li>
+            <li><a href="about.html">About Our Heritage</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html?cat=beds">Beds & Bedrooms</a></li>
+            <li><a href="catalog.html?cat=sofas">Living Room Sofas</a></li>
+            <li><a href="catalog.html?cat=chairs">Chairs & Lounge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone-alt"></i> <span>+92 305 5611428</span></li>
+            <li><i class="fab fa-whatsapp"></i> <span>+92 305 5611428 (Direct Price Inquiries)</span></li>
+            <li><i class="fas fa-envelope"></i> <span>bmfurnitures74@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BM Furnitures. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <div class="whatsapp-float" onclick="openGeneralWhatsApp()">
+    <i class="fab fa-whatsapp whatsapp-icon-btn"></i>
+    <span class="whatsapp-text">Inquire Price</span>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contactName").value;
+      const phone = document.getElementById("contactPhone").value;
+      const category = document.getElementById("contactCategory").value;
+      const msg = document.getElementById("contactMsg").value;
+
+      const fullText = `Hello BM Furnitures! My name is *${name}* (Phone: ${phone}). I am interested in *${category}*.\n\nRequirement: ${msg || 'Please send me pricing details.'}`;
+      const encodedMsg = encodeURIComponent(fullText);
+      window.open(`https://wa.me/923055611428?text=${encodedMsg}`, "_blank");
+    });
+  </script>
+</body>
+</html>

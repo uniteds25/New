@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BM Furnitures | Luxury Handcrafted Furniture & Bespoke Designs</title>
+  <meta name="description" content="Discover premium handcrafted beds, sofas, armchairs, and luxury home decor at BM Furnitures. Custom woodworking & nationwide delivery in Pakistan." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fas fa-phone-alt"></i> +923055611428</span>
+        <span><i class="fas fa-envelope"></i> bmfurnitures74@gmail.com</span>
+      </div>
+      <div class="top-info">
+        <a href="https://wa.me/923055611428?text=Hello%20BM%20Furnitures,%20I%20have%20an%20inquiry." target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+        <div class="brand-text">
+          <span class="brand-name">BM FURNITURES</span>
+          <span class="brand-tagline">Bespoke Elegance</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="catalog.html" class="nav-link">Catalog & Pricing</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-whatsapp" onclick="openGeneralWhatsApp()">
+          <i class="fab fa-whatsapp"></i> WhatsApp Quote
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fas fa-gem"></i> Premium Furniture Collection</span>
+        <h1 class="hero-title">Crafting Timeless <span class="gold-gradient-text">Elegance</span> For Your Home</h1>
+        <p class="hero-subtitle">Experience master woodworking, bespoke tufted velvet beds, and handcrafted royal sofas designed to elevate your living space.</p>
+        
+        <div class="hero-btns">
+          <a href="catalog.html" class="btn btn-primary"><i class="fas fa-th-large"></i> Explore Catalog</a>
+          <button class="btn btn-outline" onclick="openGeneralWhatsApp()"><i class="fab fa-whatsapp"></i> Inquire Price on WhatsApp</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>100%</h3>
+            <p>Handcrafted Wood</p>
+          </div>
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Masterpiece Designs</p>
+          </div>
+          <div class="stat-item">
+            <h3>Direct</h3>
+            <p>WhatsApp Quotes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Showcase Section -->
+  <section class="categories-section">
+    <div class="container">
+      <span class="section-tag">Curated Categories</span>
+      <h2 class="section-title">Explore Our Signature Collections</h2>
+      <p class="section-desc">From regal bedroom suites to ergonomic high-back lounge seating, find the perfect statement piece.</p>
+
+      <div class="category-grid">
+        <!-- Bedrooms Card -->
+        <div class="category-card">
+          <img src="Bed/IMG-20260804-WA0016.jpg.jpeg" alt="Luxury Bedrooms" />
+          <div class="category-overlay">
+            <span class="category-count">15+ Models Available</span>
+            <h3 class="category-title">Master Bedrooms & Beds</h3>
+            <a href="catalog.html?cat=beds" class="category-link">View Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Sofas Card -->
+        <div class="category-card">
+          <img src="Sofas/IMG-20260804-WA0021.jpg.jpeg" alt="Luxury Sofas" />
+          <div class="category-overlay">
+            <span class="category-count">5+ Premium Sets</span>
+            <h3 class="category-title">Living Room Sofas</h3>
+            <a href="catalog.html?cat=sofas" class="category-link">View Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Chairs Card -->
+        <div class="category-card">
+          <img src="Chairs/IMG-20260804-WA0017.jpg.jpeg" alt="Designer Chairs" />
+          <div class="category-overlay">
+            <span class="category-count">7+ Accent Chairs</span>
+            <h3 class="category-title">Chairs & Armchairs</h3>
+            <a href="catalog.html?cat=chairs" class="category-link">View Collection <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Section -->
+  <section class="catalog-section">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <span class="section-tag">Flagship Models</span>
+        <h2 class="section-title">Featured Creations</h2>
+        <p class="section-desc" style="margin: 0 auto;">Tap any item to view specifications or inquire instantly on WhatsApp for exclusive prices.</p>
+      </div>
+
+      <div class="products-grid" id="featuredGrid">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div style="text-align: center; margin-top: 3.5rem;">
+        <a href="catalog.html" class="btn btn-primary"><i class="fas fa-th"></i> Browse Full Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us-section">
+    <div class="container">
+      <div style="text-align: center;">
+        <span class="section-tag">The BM Distinction</span>
+        <h2 class="section-title">Why Choose BM Furnitures</h2>
+        <p class="section-desc" style="margin: 0 auto;">Uncompromising quality, seasoned hardwood construction, and tailored custom orders.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-hammer"></i></div>
+          <h3>Master Craftsmanship</h3>
+          <p>Hand-carved and assembled by veteran artisans using seasoned Sheesham and solid Teak wood.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-sliders-h"></i></div>
+          <h3>Custom Bespoke Sizing</h3>
+          <p>Modify fabrics, wood polishes, dimensions, and headboard height to match your interior design seamlessly.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>Direct WhatsApp Pricing</h3>
+          <p>No hidden markups. Instant direct contact with sales consultants to negotiate best rates.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-truck-loading"></i></div>
+          <h3>Safe Delivery</h3>
+          <p>Secure packaging and reliable transport directly to your doorstep with white-glove setup options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <span class="section-tag">Personalized Service</span>
+      <h2 class="section-title">Need a Custom Furniture Design?</h2>
+      <p style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 2rem;">Send us your reference photo or dimensions on WhatsApp, and our team will craft it according to your exact specifications.</p>
+      <button class="btn btn-whatsapp" style="font-size: 1.1rem; padding: 1rem 2.2rem;" onclick="openGeneralWhatsApp()">
+        <i class="fab fa-whatsapp"></i> Start WhatsApp Consultation (+923055611428)
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+            <div class="brand-text">
+              <span class="brand-name">BM FURNITURES</span>
+              <span class="brand-tagline">Bespoke Elegance</span>
+            </div>
+          </div>
+          <p>BM Furnitures offers high-end luxury beds, plush living room sofa suites, and executive seating. Built for lasting grandeur and everyday comfort.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Catalog & Pricing</a></li>
+            <li><a href="about.html">About Our Heritage</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html?cat=beds">Bedrooms & Beds</a></li>
+            <li><a href="catalog.html?cat=sofas">Living Room Sofas</a></li>
+            <li><a href="catalog.html?cat=chairs">Chairs & Lounge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone-alt"></i> <span>+92 305 5611428</span></li>
+            <li><i class="fab fa-whatsapp"></i> <span>+92 305 5611428 (Direct Price Inquiries)</span></li>
+            <li><i class="fas fa-envelope"></i> <span>bmfurnitures74@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BM Furnitures. All Rights Reserved.</p>
+        <p>Premium Furniture Design & Craftsmanship</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <div class="whatsapp-float" onclick="openGeneralWhatsApp()">
+    <i class="fab fa-whatsapp whatsapp-icon-btn"></i>
+    <span class="whatsapp-text">Inquire Price</span>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="productModal" onclick="closeProductModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-img-wrapper">
+        <img id="modalImg" src="" alt="Product Image" />
+      </div>
+      <div class="modal-details">
+        <span class="modal-category" id="modalCat">Category</span>
+        <h3 class="modal-title" id="modalTitle">Product Title</h3>
+        <p class="modal-desc" id="modalDesc">Detailed description...</p>
+        
+        <div class="modal-specs">
+          <div class="spec-row">
+            <span class="spec-label">Material & Finish:</span>
+            <span class="spec-val" id="modalMaterial">Solid Wood</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Dimensions / Size:</span>
+            <span class="spec-val" id="modalDimensions">King Size</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Pricing Status:</span>
+            <span class="spec-val" style="color: var(--gold-light);">Direct WhatsApp Quote</span>
+          </div>
+        </div>
+
+        <button class="btn btn-whatsapp" id="modalWaBtn">
+          <i class="fab fa-whatsapp"></i> Inquire Price on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

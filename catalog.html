@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog & Furniture Pricing | BM Furnitures</title>
+  <meta name="description" content="Browse full furniture collection by BM Furnitures: Beds, Sofas, and Chairs. Direct WhatsApp pricing and custom order requests." />
+  
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-info">
+        <span><i class="fas fa-phone-alt"></i> +923055611428</span>
+        <span><i class="fas fa-envelope"></i> bmfurnitures74@gmail.com</span>
+      </div>
+      <div class="top-info">
+        <a href="https://wa.me/923055611428?text=Hello%20BM%20Furnitures,%20I%20have%20an%20inquiry." target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">
+        <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+        <div class="brand-text">
+          <span class="brand-name">BM FURNITURES</span>
+          <span class="brand-tagline">Bespoke Elegance</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="catalog.html" class="nav-link active">Catalog & Pricing</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-whatsapp" onclick="openGeneralWhatsApp()">
+          <i class="fab fa-whatsapp"></i> WhatsApp Quote
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <div style="background: linear-gradient(180deg, #181a1f 0%, #111215 100%); padding: 4rem 0 2rem 0; border-bottom: 1px solid var(--border-dark);">
+    <div class="container" style="text-align: center;">
+      <span class="section-tag">Complete Collection</span>
+      <h1 class="section-title">BM Furnitures Catalog</h1>
+      <p class="section-desc" style="margin: 0 auto;">Select any category or search for specific designs. Contact us on WhatsApp for instant pricing & customization options.</p>
+    </div>
+  </div>
+
+  <!-- Catalog Main Section -->
+  <section class="catalog-section">
+    <div class="container">
+      
+      <!-- Catalog Controls -->
+      <div class="catalog-header">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-category="all">All Items</button>
+          <button class="filter-btn" data-category="beds">Beds & Master Sets</button>
+          <button class="filter-btn" data-category="sofas">Living Room Sofas</button>
+          <button class="filter-btn" data-category="chairs">Accent Chairs</button>
+        </div>
+
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="catalogSearch" placeholder="Search furniture or wood type..." />
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="catalogGrid">
+        <!-- JS Dynamic Output -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo.png" alt="BM Furnitures Logo" />
+            <div class="brand-text">
+              <span class="brand-name">BM FURNITURES</span>
+              <span class="brand-tagline">Bespoke Elegance</span>
+            </div>
+          </div>
+          <p>Handcrafted furniture crafted with passion and precision. Direct pricing via WhatsApp.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Catalog & Pricing</a></li>
+            <li><a href="about.html">About Our Heritage</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html?cat=beds">Beds & Bedrooms</a></li>
+            <li><a href="catalog.html?cat=sofas">Living Room Sofas</a></li>
+            <li><a href="catalog.html?cat=chairs">Chairs & Lounge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-phone-alt"></i> <span>+92 305 5611428</span></li>
+            <li><i class="fab fa-whatsapp"></i> <span>+92 305 5611428 (Direct Price Inquiries)</span></li>
+            <li><i class="fas fa-envelope"></i> <span>bmfurnitures74@gmail.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BM Furnitures. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <div class="whatsapp-float" onclick="openGeneralWhatsApp()">
+    <i class="fab fa-whatsapp whatsapp-icon-btn"></i>
+    <span class="whatsapp-text">Inquire Price</span>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal-overlay" id="productModal" onclick="closeProductModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeProductModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-img-wrapper">
+        <img id="modalImg" src="" alt="Product Image" />
+      </div>
+      <div class="modal-details">
+        <span class="modal-category" id="modalCat">Category</span>
+        <h3 class="modal-title" id="modalTitle">Product Title</h3>
+        <p class="modal-desc" id="modalDesc">Detailed description...</p>
+        
+        <div class="modal-specs">
+          <div class="spec-row">
+            <span class="spec-label">Material & Finish:</span>
+            <span class="spec-val" id="modalMaterial">Solid Wood</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Dimensions / Size:</span>
+            <span class="spec-val" id="modalDimensions">King Size</span>
+          </div>
+          <div class="spec-row">
+            <span class="spec-label">Pricing Status:</span>
+            <span class="spec-val" style="color: var(--gold-light);">Direct WhatsApp Quote</span>
+          </div>
+        </div>
+
+        <button class="btn btn-whatsapp" id="modalWaBtn">
+          <i class="fab fa-whatsapp"></i> Inquire Price on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Handle URL category query param
+    document.addEventListener("DOMContentLoaded", () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const catParam = urlParams.get("cat");
+      if (catParam) {
+        const targetBtn = document.querySelector(`.filter-btn[data-category="${catParam}"]`);
+        if (targetBtn) {
+          targetBtn.click();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
