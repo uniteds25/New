@@ -1010,6 +1010,24 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 10px rgba(197, 160, 89, 0.2);
 }
 
+/* Backdrop Overlay for Mobile Nav */
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 998;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition-fast);
+}
+
+.nav-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
 /* Responsive Media Queries */
 @media (max-width: 992px) {
   .hero-title {
@@ -1017,61 +1035,294 @@ h1, h2, h3, h4, h5, h6 {
   }
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
   }
   .contact-grid {
     grid-template-columns: 1fr;
   }
   .modal-box {
     grid-template-columns: 1fr;
-    max-height: 90vh;
+    max-height: 88vh;
     overflow-y: auto;
   }
   .modal-img-wrapper {
-    height: 250px;
+    height: 240px;
   }
 }
 
 @media (max-width: 768px) {
+  /* Top Bar Mobile */
+  .top-bar {
+    padding: 0.4rem 0;
+    font-size: 0.75rem;
+  }
   .top-bar-content {
     flex-direction: column;
-    gap: 0.5rem;
+    gap: 0.4rem;
+    align-items: center;
     text-align: center;
   }
+  .top-info {
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Header & Logo Mobile */
+  .navbar {
+    padding: 0.6rem 0;
+  }
+  .brand-logo img {
+    height: 38px;
+  }
+  .brand-name {
+    font-size: 1.05rem;
+  }
+  .brand-tagline {
+    font-size: 0.55rem;
+    letter-spacing: 1.8px;
+  }
+
+  /* Mobile WhatsApp Button in Header */
+  .nav-actions .btn-whatsapp span {
+    display: none;
+  }
+  .nav-actions .btn-whatsapp {
+    padding: 0.5rem 0.75rem;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+  }
+
+  /* Mobile Slide-Out Navigation Drawer */
   .nav-menu {
     position: fixed;
-    top: 70px;
-    left: -100%;
-    width: 100%;
-    height: calc(100vh - 70px);
-    background: var(--bg-primary);
+    top: 0;
+    right: -100%;
+    width: 82%;
+    max-width: 320px;
+    height: 100vh;
+    background: #15171c;
+    border-left: 1px solid var(--border-dark);
     flex-direction: column;
-    justify-content: center;
-    transition: 0.4s ease;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 5rem 1.8rem 2rem 1.8rem;
+    gap: 0.5rem;
+    box-shadow: -10px 0 30px rgba(0,0,0,0.7);
+    transition: right 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 999;
   }
   .nav-menu.active {
-    left: 0;
+    right: 0;
   }
-  .mobile-toggle {
+
+  .nav-link {
+    font-size: 1.15rem;
+    width: 100%;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     display: block;
   }
+
+  .mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(197, 160, 89, 0.1);
+    border: 1px solid var(--border-dark);
+    border-radius: var(--radius-sm);
+    color: var(--gold-primary);
+    font-size: 1.25rem;
+    z-index: 1001;
+  }
+
+  /* Hero Section Mobile */
+  .hero-section {
+    min-height: auto;
+    padding: 3rem 0;
+  }
   .hero-title {
-    font-size: 2.2rem;
+    font-size: 1.95rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-btns {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+  .hero-btns .btn {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    text-align: center;
+  }
+  .stat-item h3 {
+    font-size: 1.3rem;
+  }
+  .stat-item p {
+    font-size: 0.7rem;
+  }
+
+  /* Sections Padding */
+  .categories-section, .catalog-section, .why-us-section {
+    padding: 3.5rem 0;
   }
   .section-title {
-    font-size: 2rem;
+    font-size: 1.75rem;
   }
-  .footer-grid {
+  .section-desc {
+    font-size: 0.9rem;
+    margin-bottom: 1.8rem;
+  }
+
+  /* Category Cards Mobile */
+  .category-grid {
     grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
+  .category-card {
+    height: 250px;
+  }
+  .category-overlay {
+    padding: 1.25rem;
+  }
+  .category-title {
+    font-size: 1.3rem;
+  }
+
+  /* Filter Tabs & Search Mobile */
   .catalog-header {
-    flex-direction: column;
-    align-items: stretch;
+    margin-bottom: 2rem;
+    gap: 1rem;
+  }
+  .filter-tabs {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+    gap: 0.5rem;
+  }
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    flex-shrink: 0;
   }
   .search-box {
     width: 100%;
   }
+
+  /* Products Grid Mobile */
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .product-thumb {
+    height: 200px;
+  }
+  .quick-view-btn {
+    opacity: 1;
+    transform: translateY(0);
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+  .product-info {
+    padding: 1.1rem;
+  }
+  .product-name {
+    font-size: 1.05rem;
+  }
+
+  /* Features Grid */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .feature-card {
+    padding: 1.5rem;
+  }
+
+  /* CTA Banner Mobile */
+  .cta-banner {
+    padding: 3.5rem 0;
+  }
+
+  /* Footer Mobile */
+  .site-footer {
+    padding: 3.5rem 0 1.5rem 0;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  /* Contact Page Mobile */
+  .contact-card {
+    padding: 1.25rem;
+  }
+  .form-control {
+    font-size: 16px; /* Prevents auto-zoom on iOS */
+    padding: 0.8rem 1rem;
+  }
+
+  /* Modal Popup Mobile */
+  .modal-overlay {
+    padding: 0.5rem;
+  }
+  .modal-box {
+    border-radius: var(--radius-md);
+  }
+  .modal-details {
+    padding: 1.25rem;
+  }
+  .modal-title {
+    font-size: 1.3rem;
+  }
+
+  /* Floating WhatsApp Button Mobile */
+  .whatsapp-float {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.7rem 1rem;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  }
   .whatsapp-text {
-    display: none;
+    display: inline-block;
+    font-size: 0.8rem;
   }
 }
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.7rem;
+  }
+  .top-info {
+    font-size: 0.7rem;
+  }
+  .brand-name {
+    font-size: 0.95rem;
+  }
+}
+

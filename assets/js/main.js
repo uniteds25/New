@@ -327,18 +327,40 @@ function openGeneralWhatsApp() {
 
 // UI Controllers
 document.addEventListener("DOMContentLoaded", () => {
-  // Mobile Nav Toggle
+  // Mobile Nav Toggle & Backdrop Overlay
   const mobileToggle = document.getElementById("mobileToggle");
   const navMenu = document.getElementById("navMenu");
   
   if (mobileToggle && navMenu) {
-    mobileToggle.addEventListener("click", () => {
-      navMenu.classList.toggle("active");
-      const icon = mobileToggle.querySelector("i");
-      if (icon) {
-        icon.classList.toggle("fa-bars");
-        icon.classList.toggle("fa-times");
+    // Create backdrop overlay for mobile menu
+    let navOverlay = document.createElement("div");
+    navOverlay.className = "nav-overlay";
+    document.body.appendChild(navOverlay);
+
+    function toggleMenu(open) {
+      const shouldOpen = open !== undefined ? open : !navMenu.classList.contains("active");
+      if (shouldOpen) {
+        navMenu.classList.add("active");
+        navOverlay.classList.add("active");
+        document.body.style.overflow = "hidden";
+        const icon = mobileToggle.querySelector("i");
+        if (icon) icon.className = "fas fa-times";
+      } else {
+        navMenu.classList.remove("active");
+        navOverlay.classList.remove("active");
+        document.body.style.overflow = "";
+        const icon = mobileToggle.querySelector("i");
+        if (icon) icon.className = "fas fa-bars";
       }
+    }
+
+    mobileToggle.addEventListener("click", () => toggleMenu());
+    navOverlay.addEventListener("click", () => toggleMenu(false));
+
+    // Close menu when tapping any nav link
+    const navLinks = navMenu.querySelectorAll(".nav-link");
+    navLinks.forEach(link => {
+      link.addEventListener("click", () => toggleMenu(false));
     });
   }
 
