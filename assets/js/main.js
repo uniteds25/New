@@ -395,11 +395,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     catalogGrid.innerHTML = filtered.map(item => `
-      <div class="product-card" data-id="${item.id}">
+      <div class="product-card" data-id="${item.id}" onclick="openProductModal('${item.id}')" style="cursor: pointer;">
         <div class="product-thumb">
           <span class="product-badge">${item.categoryLabel}</span>
           <img src="${item.image}" alt="${item.name}" loading="lazy" />
-          <button class="quick-view-btn" onclick="openProductModal('${item.id}')" title="Quick View">
+          <button class="quick-view-btn" onclick="event.stopPropagation(); openProductModal('${item.id}')" title="Quick View">
             <i class="fas fa-eye"></i>
           </button>
         </div>
@@ -412,7 +412,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <span class="price-text">Price:</span>
               <div class="price-value">Inquire via WhatsApp</div>
             </div>
-            <button class="btn btn-whatsapp" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="openWhatsAppInquiry('${item.name.replace(/'/g, "\\'")}', '${item.categoryLabel}')">
+            <button class="btn btn-whatsapp" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="event.stopPropagation(); openWhatsAppInquiry('${item.name.replace(/'/g, "\\'")}', '${item.categoryLabel}')">
               <i class="fab fa-whatsapp"></i> Inquire
             </button>
           </div>
@@ -425,11 +425,11 @@ document.addEventListener("DOMContentLoaded", () => {
   if (featuredGrid) {
     const featuredItems = PRODUCTS_DATA.filter(p => p.featured).slice(0, 6);
     featuredGrid.innerHTML = featuredItems.map(item => `
-      <div class="product-card">
+      <div class="product-card" onclick="openProductModal('${item.id}')" style="cursor: pointer;">
         <div class="product-thumb">
           <span class="product-badge">${item.categoryLabel}</span>
           <img src="${item.image}" alt="${item.name}" loading="lazy" />
-          <button class="quick-view-btn" onclick="openProductModal('${item.id}')" title="Quick View">
+          <button class="quick-view-btn" onclick="event.stopPropagation(); openProductModal('${item.id}')" title="Quick View">
             <i class="fas fa-eye"></i>
           </button>
         </div>
@@ -442,7 +442,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <span class="price-text">Pricing:</span>
               <div class="price-value">On Request</div>
             </div>
-            <button class="btn btn-whatsapp" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="openWhatsAppInquiry('${item.name.replace(/'/g, "\\'")}', '${item.categoryLabel}')">
+            <button class="btn btn-whatsapp" style="padding: 0.5rem 1rem; font-size: 0.85rem;" onclick="event.stopPropagation(); openWhatsAppInquiry('${item.name.replace(/'/g, "\\'")}', '${item.categoryLabel}')">
               <i class="fab fa-whatsapp"></i> Inquire
             </button>
           </div>
@@ -495,11 +495,13 @@ function openProductModal(productId) {
   }
 
   modalOverlay.classList.add("active");
+  document.body.style.overflow = "hidden";
 }
 
 function closeProductModal() {
   const modalOverlay = document.getElementById("productModal");
   if (modalOverlay) {
     modalOverlay.classList.remove("active");
+    document.body.style.overflow = "";
   }
 }
